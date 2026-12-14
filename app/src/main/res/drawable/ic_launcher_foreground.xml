@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Original ZENITH launcher mark: gold crown above a neon-cyan Z.
+  Drawn as a vector so no raster assets are needed.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Crown -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,38 L30,22 L42,31 L54,18 L66,31 L78,22 L74,38 Z"
+        android:strokeWidth="4"
+        android:strokeColor="#FFC400"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Z top bar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,50 L74,50"
+        android:strokeWidth="7"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+
+    <!-- Z diagonal -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M74,50 L34,84"
+        android:strokeWidth="7"
+        android:strokeColor="#2979FF"
+        android:strokeLineCap="round" />
+
+    <!-- Z bottom bar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,84 L74,84"
+        android:strokeWidth="7"
+        android:strokeColor="#00E5FF"
+        android:strokeLineCap="round" />
+</vector>

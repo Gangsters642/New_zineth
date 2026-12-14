@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- Base window theme. The real UI theme is ZenithTheme in Compose. -->
-    <style name="Theme.ZENITH" parent="android:Theme.Material.NoActionBar">
-        <item name="android:windowBackground">@color/zenith_background</item>
-        <item name="android:statusBarColor">@android:color/transparent</item>
-        <item name="android:navigationBarColor">@android:color/transparent</item>
-    </style>
-</resources>

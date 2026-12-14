@@ -2,35 +2,6 @@
 
 **Think. Assist. Automate.**
 
-## 📱 Download the APK
-
-Grab **ZENITH.apk** from the [latest release](../../releases/latest).
-Every push to `main` runs the unit tests, builds the APK with GitHub
-Actions, and publishes it there automatically. Requires Android 8.0+.
-
-## ✨ v0.2.0 — Cyber UI update
-
-Same app, same package (`com.zenith.assistant`), same features — a
-complete future-tech, hacker-level interface:
-
-- Animated matrix-rain + VR perspective-grid background on every screen
-- Boot sequence splash (`HACKER MODE: ON`) with progress bar
-- Glitch title, HUD rings, blinking `SYS.ONLINE` status pills
-- Reactor-style voice orb: tick rings, counter-rotating arcs, orbiting
-  particles, state colours (green listening, magenta speaking)
-- Waveform equalizer bars on Home, Chat (while listening) and Voice
-- Terminal-style chat: neon bubbles, hacker typing loader, starter chips
-- Clean grouped Settings: one card per group, API fields expand only in
-  API mode, Save pinned at the bottom with clear status feedback
-- Animated screen transitions and a glass neon bottom bar
-
-No function was removed or changed: chat, voice recognition, TTS,
-mock/API providers and every setting behave exactly as before.
-The project also moved to the standard Android Studio layout
-(`app/src/main/java/...`) so it builds as-is, locally and in CI.
-
----
-
 ZENITH is a personal AI assistant Android app. Phase 1 delivers the working
 foundation: a futuristic home screen, text chat, a voice conversation screen
 (Android speech recognition + text-to-speech), a configurable AI provider
